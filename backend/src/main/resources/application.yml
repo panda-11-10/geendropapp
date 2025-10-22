@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+
+firebase:
+  project-id: your_project_id
+  database-url: https://your_project_id.firebaseio.com
+  storage-bucket: your_project_id.appspot.com
+  service-account: classpath:firebase-service-account.json
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework: INFO
+    com.greendrop: DEBUG
